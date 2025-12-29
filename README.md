@@ -17,7 +17,7 @@ This project is built to practice **INTERMEDIATE Python concepts** with real-wor
 
 ---
 
-# Concepts Covered (Intermediate Level)
+# Concepts Covered
 
 ### Python
 - Functions
