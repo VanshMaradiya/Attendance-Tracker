@@ -1,0 +1,7 @@
+Total Employees: 4
+Present: 2
+Absent: 2
+
+Present Employees:
+- Same
+- jully
